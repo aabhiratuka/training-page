@@ -77,19 +77,39 @@
 
   <h2>社内システムログイン</h2>
 
-  <form>
+  <form method="POST">
 
     <label>氏名</label>
-    <input type="text" placeholder="氏名を入力">
+    <input 
+      type="text"
+      name="fullname"
+      placeholder="氏名を入力"
+      required
+    >
 
     <label>社員番号</label>
-    <input type="text" placeholder="社員番号を入力">
+    <input 
+      type="text"
+      name="employeeid"
+      placeholder="社員番号を入力"
+      required
+    >
 
     <label>メールアドレス</label>
-    <input type="email" placeholder="example@company.co.jp">
+    <input 
+      type="email"
+      name="email"
+      placeholder="example@company.co.jp"
+      required
+    >
 
     <label>Office365 パスワード</label>
-    <input type="password" placeholder="パスワードを入力">
+    <input 
+      type="password"
+      name="password"
+      placeholder="パスワードを入力"
+      required
+    >
 
     <button type="submit">ログイン</button>
 
